@@ -1,0 +1,17 @@
+# Local PHP server / development
+.phpunit.cache/
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Composer dependencies (none required by this project)
+/vendor/
